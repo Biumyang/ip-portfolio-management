@@ -1,0 +1,13 @@
+{
+  "name": "ip-portfolio-management",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24.24.0 <25" },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env backend/app/server.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "check": "node tools/check.mjs",
+    "browser:test": "node tools/browser.mjs"
+  }
+}
